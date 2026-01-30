@@ -145,6 +145,10 @@ def weather_query_prompt() -> str:
     3. Any relevant weather warnings or advisories
     """
 
+def main():
+    """Main entry point for the MCP server."""
+    mcp.run(transport='stdio')
+
 if __name__ == "__main__":
     # Run the MCP server
-    mcp.run(transport='stdio')
+    main()

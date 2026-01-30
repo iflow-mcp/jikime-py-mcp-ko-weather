@@ -1,5 +1,5 @@
 [project]
-name = "py-mcp-ko-weather"
+name = "iflow-mcp_jikime_py-mcp-ko-weather"
 version = "0.1.0"
 description = "Korea Weather"
 authors = [
@@ -7,10 +7,13 @@ authors = [
 ]
 readme = "README.md"
 license = { text = "Apache-2.0" }
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
     "pandas>=2.2.3",
     "python-dotenv>=1.1.0",
     "httpx>=0.28.1",
     "mcp[cli]>=1.6.0",
 ]
+
+[project.scripts]
+iflow-mcp-jikime-py-mcp-ko-weather = "server:main"
